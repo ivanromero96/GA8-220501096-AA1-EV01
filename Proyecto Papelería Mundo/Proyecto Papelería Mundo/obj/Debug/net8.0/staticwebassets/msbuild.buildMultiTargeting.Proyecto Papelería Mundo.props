@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Proyecto Papelería Mundo.props" />
+</Project>

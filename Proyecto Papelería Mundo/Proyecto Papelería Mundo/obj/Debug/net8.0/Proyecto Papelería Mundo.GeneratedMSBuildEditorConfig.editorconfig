@@ -1,0 +1,169 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Proyecto_Papelería_Mundo
+build_property.RootNamespace = Proyecto_Papelería_Mundo
+build_property.ProjectDir = C:\Users\Oscar\Desktop\GA8-220501096-AA1-EV01\Proyecto Papelería Mundo\Proyecto Papelería Mundo\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\Oscar\Desktop\GA8-220501096-AA1-EV01\Proyecto Papelería Mundo\Proyecto Papelería Mundo
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Clientes/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpZW50ZXNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Clientes/CreateRolCajero.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpZW50ZXNcQ3JlYXRlUm9sQ2FqZXJvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Clientes/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpZW50ZXNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Clientes/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpZW50ZXNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Clientes/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpZW50ZXNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Clientes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpZW50ZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Home/IndexCajero.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleENhamVyby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Home/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/ListaCompra/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGlzdGFDb21wcmFcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/ListaCompra/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGlzdGFDb21wcmFcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/ListaCompra/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGlzdGFDb21wcmFcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/ListaCompra/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGlzdGFDb21wcmFcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/ListaCompra/ListaProductos.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGlzdGFDb21wcmFcTGlzdGFQcm9kdWN0b3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Productos/AgregarProducto.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdG9zXEFncmVnYXJQcm9kdWN0by5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Productos/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdG9zXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Productos/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdG9zXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Productos/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdG9zXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Productos/ListarProductos.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdG9zXExpc3RhclByb2R1Y3Rvcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/RegistrosVentas/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVnaXN0cm9zVmVudGFzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/RegistrosVentas/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVnaXN0cm9zVmVudGFzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/RegistrosVentas/Detail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVnaXN0cm9zVmVudGFzXERldGFpbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/RegistrosVentas/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVnaXN0cm9zVmVudGFzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Usuario/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Usuario/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Usuario/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Usuario/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Usuario/EditProfile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xFZGl0UHJvZmlsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Usuario/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Oscar/Desktop/GA8-220501096-AA1-EV01/Proyecto Papelería Mundo/Proyecto Papelería Mundo/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-jowl4lz8wl
